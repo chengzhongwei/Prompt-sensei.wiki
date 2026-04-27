@@ -13,6 +13,7 @@
 **If you are new, start here:**
 
 1. [Real Usage Examples](Real-Usage-Examples)
+2. [Change logs](Change-logs)
 
 **Prompt Sensei is designed to be private, encouraging, and stage-aware.**
 
